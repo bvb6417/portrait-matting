@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+*.spec
+.build-cache/
+.uv-packager/
+
+# 本地导出结果
+导出/
+export/
+output/

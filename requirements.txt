@@ -1,0 +1,6 @@
+Pillow>=10
+numpy>=1.24
+opencv-python>=4.8
+onnxruntime>=1.20
+tkinterdnd2>=0.4
+tkwebui>=0.6.1
